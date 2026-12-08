@@ -1,0 +1,43 @@
+ANÁLISE E DECISÕES APLICADAS
+
+Referência de design: https://bottons2.vercel.app/
+Referência de oferta: https://k-pop-card-studio.netlify.app/
+
+PONTOS FORTES DA OFERTA DE PHOTOCARDS
+- Produto concreto: demonstrações dos arquivos e do uso impresso.
+- Apelo de pertencimento: grupos, artistas e organização da coleção.
+- Baixa barreira inicial: pacote de entrada com preço acessível.
+- Premium tem diferença visível: mais photocards e materiais adicionais.
+- Guia de impressão resolve uma objeção prática de quem nunca imprimiu.
+- FAQ esclarece formato digital, recebimento e necessidade de impressora.
+
+O QUE FOI TRAZIDO DA LP BOTTONS
+- Montserrat em títulos grandes e fortes; Inter para leitura.
+- Hierarquia com palavras em cor de destaque, contraste e seções claras.
+- Hero dividido entre promessa e imagem do produto.
+- Comparação Básico/Premium, garantia, FAQ e chamadas recorrentes.
+- Upgrade opcional de R$ 10 para Premium por R$ 19,90.
+- Roleta de benefício promocional, adaptada para preto e rosa.
+
+COMO A NOVA VERSÃO PASSA MAIS VALOR
+- Benefício emocional no início: bias, eras e uma coleção pessoal.
+- Cada item ganha um uso: binder, mural, estudo, presente e organização.
+- A compra é explicada em três passos: escolher, acessar e imprimir.
+- Os guias mostram apoio à execução; os bônus mostram novas possibilidades.
+- O Premium é comparado por conteúdo, sem preços avulsos inventados.
+- O upgrade explicita o total de R$ 19,90 e a diferença de R$ 9,90.
+- Filtros por grupos facilitam explorar as amostras no celular e desktop.
+- Fontes e imagens são locais para a página não depender do concorrente.
+
+TRATAMENTO DOS GATILHOS
+Aplicados: identificação com fandom, demonstração, valor do pacote,
+comparação de planos, preço de referência real de R$ 27, desconto de
+R$ 7,10, bônus, garantia e redução das dúvidas antes do checkout.
+Não aplicados: avaliações de terceiros como se fossem suas, escassez
+fictícia, contagem regressiva que reinicia ou promessa de receita.
+A roleta tem resultado garantido informado antes do giro.
+
+OBSERVAÇÃO
+Não tive acesso aos dados de conversão ou anúncios das páginas.
+Esta análise trata da estrutura e do conteúdo, sem afirmar resultados
+de vendas ou melhora de conversão medida.

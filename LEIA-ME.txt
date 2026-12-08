@@ -1,0 +1,84 @@
+K-POP STUDIO — LANDING PAGE
+
+COMO VER ANTES DE PUBLICAR
+Abra index.html no navegador, mantendo a pasta assets ao lado.
+O arquivo separado PREVIA-KPOP.html é uma cópia independente com tudo
+incorporado: basta dar dois cliques, sem instalar nada e sem internet.
+A prévia representa os links configurados no momento da geração.
+Depois de editar config.js, visualize o index.html da pasta do projeto.
+
+CONFIGURAÇÃO DOS CHECKOUTS
+Abra config.js em qualquer editor de texto. Preencha os três campos:
+
+  basico: 'https://SEU-CHECKOUT-DE-10-REAIS',
+  premium: 'https://SEU-CHECKOUT-DE-27-REAIS',
+  promocional: 'https://SEU-CHECKOUT-DE-19-90'
+
+Cada link precisa apontar para a oferta correspondente na plataforma.
+A LP não altera o valor cobrado pelo provedor de pagamento.
+Não reaproveitamos links, pixels ou credenciais das páginas de referência.
+Sem link, o botão mostra um aviso de prévia e não encaminha compradores.
+O suporteEmail é opcional. Preencha para exibir o contato no rodapé.
+
+O QUE ACONTECE EM CADA BOTÃO
+- Básico R$ 10: abre o comparativo com Premium por R$ 19,90.
+- Aceitar upgrade: checkout promocional de R$ 19,90.
+- Continuar com Básico: checkout de R$ 10, sem upgrade obrigatório.
+- Premium no quadro de planos: checkout de R$ 27.
+- Roleta: revela sempre Premium por R$ 19,90, com benefício garantido
+  informado antes do giro. Não é anunciada como sorteio aleatório.
+
+ROLETA E SAÍDA
+No desktop, ao levar o mouse para fora pelo topo após pelo menos 20
+segundos, a roleta aparece uma vez por sessão. Ela não aparece sobre
+outro modal nem após um clique de compra na mesma sessão.
+No celular, use "Meu bônus" no rodapé. Navegadores não permitem detectar
+o fechamento da aba com confiabilidade; a LP não prende o botão Voltar.
+O atalho manual funciona também no desktop.
+Em config.js, roleta.ativa desativa a promoção e esperaSegundos muda
+o tempo mínimo. Fechar ou pressionar Escape funciona durante o giro.
+
+PUBLICAR NO GITHUB / VERCEL
+1. Extraia o ZIP.
+2. Edite config.js com seus três links e contato.
+3. Envie os arquivos da pasta kpop-studio ao repositório GitHub.
+   O index.html deve ficar na raiz do repositório escolhido.
+4. Importe o repositório na Vercel.
+5. Selecione o preset Other. Não precisa instalar dependências nem build.
+   Mantenha o diretório de saída como a raiz do projeto.
+6. Faça o deploy e confira os três destinos dos botões.
+
+Se subir uma pasta acima, configure Root Directory como kpop-studio.
+O ZIP não contém o produto digital; o acesso deve ser entregue pela sua
+plataforma de compra. Esta é a página de venda.
+
+EDIÇÃO
+index.html: textos, seções, preços e bônus.
+styles.css: cores, tipografia e responsividade.
+app.js: filtros, modais, roleta e encaminhamento ao checkout.
+config.js: links, quantidades, prazo da garantia e opções da roleta.
+assets/: imagens e fontes locais. Não depende de CDN nem de React.
+vercel.json: ajustes simples de hospedagem.
+
+Os preços de R$ 10 / R$ 27 / R$ 19,90 estão no HTML e nos textos dos
+modais. Caso queira alterar os preços no futuro, revise todos os textos
+e os valores na plataforma de pagamento em conjunto.
+
+CONTEÚDO E IMAGENS
+Quantidades e bônus seguem a estrutura do concorrente, confirmada pelo
+solicitante: +1.500 no Básico; +4.000 e materiais extras no Premium.
+Garantia configurada em 7 dias, seguindo a referência de photocards.
+As imagens públicas foram baixadas do endereço indicado pelo solicitante:
+https://k-pop-card-studio.netlify.app/
+Fontes locais obtidas da LP de referência do solicitante:
+https://bottons2.vercel.app/
+A origem das imagens não transfere direitos de uso. Confirme a autorização
+para utilizá-las na sua oferta ou substitua-as por imagens próprias.
+Os depoimentos, nomes de clientes e avaliações do concorrente não foram
+copiados. Não foram criados contadores, escassez ou faturamentos fictícios.
+
+UTM E PRIVACIDADE
+Parâmetros de campanha permitidos são repassados ao checkout. Parâmetros
+já existentes no destino são preservados. Para desativar: repassarUTM:false.
+Sem pixels de terceiros, coleta de formulários ou rastreadores instalados.
+Usa sessionStorage para não repetir a promoção na mesma sessão.

@@ -1,0 +1,7 @@
+Imagem atual: assets/images/hero-apresentadora.jpg
+Criada com a ferramenta integrada image_gen a pedido do solicitante.
+A mulher é uma apresentadora fictícia gerada por IA, não uma cliente real.
+O JPEG de 1312 x 1199 foi otimizado para a página.
+
+Prompt final utilizado:
+Use case: precise-object-edit. Asset type: photorealistic K-pop digital product landing page hero image. Edit target: supplied product display photograph. Replace the central woman with a distinctly DIFFERENT fictional adult woman around 28 years old, warm medium-brown complexion, shoulder-length curly chestnut hair, no glasses, friendly natural smile, simple black blouse. She looks at the camera and presents the same photocards fanned out in both hands. Change the presenter's identity only: clearly different facial features and hair, realistically integrated at the same scale and position. Preserve the desk arrangement, photocard designs, binder, notebooks, coloring book, background shelves, warm light, perspective, and the framing as closely as possible. Hands and cards anatomically plausible and sharp. Natural commercial lifestyle photograph, authentic skin texture. Output the photo only, no website border, no typography, no watermark, no new products. Keep near-square landscape composition matching the input.
